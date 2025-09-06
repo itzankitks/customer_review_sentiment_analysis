@@ -1,0 +1,12 @@
+.env\
+.venv\
+my-env\
+env\
+venv\
+__pycache__\
+.ipynb_checkpoints\
+.DS_Store\
+*.pyc\
+*.pyo\
+*.pyd\
+Reviews/
